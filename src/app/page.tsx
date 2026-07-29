@@ -55,7 +55,6 @@ export default function Home() {
   return (
     <div className="cv-page min-h-full">
       <main className="animate-rise mx-auto max-w-5xl px-5 py-8 sm:px-8 sm:py-10 lg:px-10 lg:py-12">
-        {/* Header */}
         <header className="mb-8 flex flex-col gap-4 border-b border-foreground/15 pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h1 className="font-display text-[2.05rem] font-semibold leading-none tracking-tight text-foreground sm:text-[2.5rem] [transform:scaleY(1.06)] origin-left">
@@ -73,7 +72,6 @@ export default function Home() {
           </a>
         </header>
 
-        {/* About */}
         <p className="mb-8 max-w-3xl text-[15px] leading-relaxed text-muted">
           Will Shin is an author, computer science researcher, and economist.
           His work explores the intersection of artificial intelligence,
@@ -81,7 +79,6 @@ export default function Home() {
           creative projects.
         </p>
 
-        {/* Two-column: Education + Experience */}
         <div className="mb-7 grid gap-8 sm:grid-cols-2">
           <section>
             <SectionTitle>Education</SectionTitle>
@@ -114,7 +111,6 @@ export default function Home() {
           </section>
         </div>
 
-        {/* Books */}
         <section className="mb-7">
           <SectionTitle>Books</SectionTitle>
           <div className="grid gap-4 sm:grid-cols-2">
@@ -131,7 +127,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Two-column: Research + Notes */}
         <div className="mb-7 grid gap-8 sm:grid-cols-2">
           <section>
             <SectionTitle>Current Research</SectionTitle>
@@ -167,7 +162,6 @@ export default function Home() {
           </section>
         </div>
 
-        {/* Contact */}
         <section className="border-t border-line pt-5">
           <SectionTitle>Contact</SectionTitle>
           <p className="text-sm text-muted">
