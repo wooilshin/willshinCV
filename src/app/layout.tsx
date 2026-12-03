@@ -15,9 +15,9 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "Will Shin — Author · Computer Science Researcher · Economist",
+  title: "Will Shin — Author · Independent Researcher",
   description:
-    "Will Shin explores the intersection of artificial intelligence, economics, philosophy, and storytelling through books, research, and creative projects.",
+    "Will Shin is an author and independent researcher exploring the intersection of artificial intelligence, economics, philosophy, and storytelling.",
 };
 
 export default function RootLayout({

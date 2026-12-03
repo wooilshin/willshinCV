@@ -5,18 +5,15 @@ const education = [
   },
   {
     school: "Harvard University",
-    detail: "M.P.A. in International Development",
-  },
-  {
-    school: "Northwestern University",
-    detail: "MBA (dual degree with Harvard M.P.A.)",
+    detail:
+      "M.P.A. in International Development (dual degree with Northwestern MBA)",
   },
 ];
 
 const experience = [
-  "Central Bank Economist / Market Economist",
-  "IT company Principal Economist & Digital Currency Project Manager",
-  "Co-founder, Student B",
+  "Economist",
+  "IT company Digital Currency Project Principal Manager",
+  "Author, Student B",
 ];
 
 const books = [
@@ -33,14 +30,8 @@ const books = [
 ];
 
 const research = [
-  "Character Robotics and Score-Based AI Dialogue Systems",
-];
-
-const notes = [
+  "Score-Based AI Dialogue Systems",
   "Applied Mathematics for Artificial Intelligence",
-  "Game Engine Architecture",
-  "Mechanism Design in Games and Economics",
-  "Blockchain and Digital Currency",
 ];
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
@@ -55,28 +46,20 @@ export default function Home() {
   return (
     <div className="cv-page min-h-full">
       <main className="animate-rise mx-auto max-w-5xl px-5 py-8 sm:px-8 sm:py-10 lg:px-10 lg:py-12">
-        <header className="mb-8 flex flex-col gap-4 border-b border-foreground/15 pb-6 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <h1 className="font-display text-[2.05rem] font-semibold leading-none tracking-tight text-foreground sm:text-[2.5rem] [transform:scaleY(1.06)] origin-left">
-              Will Shin
-            </h1>
-            <p className="mt-1.5 text-sm text-muted sm:text-base">
-              Author · Computer Science Researcher · Economist
-            </p>
-          </div>
-          <a
-            href="mailto:wishin@seas.upenn.edu"
-            className="text-sm text-accent transition-opacity hover:opacity-70"
-          >
-            wishin@seas.upenn.edu
-          </a>
+        <header className="mb-8 border-b border-foreground/15 pb-6">
+          <h1 className="font-display text-[2.05rem] font-semibold leading-none tracking-tight text-foreground sm:text-[2.5rem] [transform:scaleY(1.06)] origin-left">
+            Will Shin
+          </h1>
+          <p className="mt-1.5 text-sm text-muted sm:text-base">
+            Author · Independent Researcher
+          </p>
         </header>
 
         <p className="mb-8 max-w-3xl text-[15px] leading-relaxed text-muted">
           Will Shin is an author, computer science researcher, and economist.
           His work explores the intersection of artificial intelligence,
-          economics, philosophy, and storytelling through books, research, and
-          creative projects.
+          economics, and storytelling through books, research, and creative
+          projects.
         </p>
 
         <div className="mb-7 grid gap-8 sm:grid-cols-2">
@@ -127,53 +110,20 @@ export default function Home() {
           </div>
         </section>
 
-        <div className="mb-7 grid gap-8 sm:grid-cols-2">
-          <section>
-            <SectionTitle>Current Research</SectionTitle>
-            <ul className="space-y-2">
-              {research.map((item) => (
-                <li
-                  key={item}
-                  className="flex gap-2 text-sm leading-snug text-foreground"
-                >
-                  <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-            <p className="mt-3 text-xs text-muted">
-              Publications — coming soon
-            </p>
-          </section>
-
-          <section>
-            <SectionTitle>Notes</SectionTitle>
-            <ul className="space-y-2">
-              {notes.map((item) => (
-                <li
-                  key={item}
-                  className="flex gap-2 text-sm leading-snug text-foreground"
-                >
-                  <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </section>
-        </div>
-
-        <section className="border-t border-line pt-5">
-          <SectionTitle>Contact</SectionTitle>
-          <p className="text-sm text-muted">
-            For research collaborations, speaking engagements, or general
-            inquiries:{" "}
-            <a
-              href="mailto:wishin@seas.upenn.edu"
-              className="font-medium text-accent transition-opacity hover:opacity-70"
-            >
-              wishin@seas.upenn.edu
-            </a>
-          </p>
+        <section>
+          <SectionTitle>Current Research</SectionTitle>
+          <ul className="space-y-2">
+            {research.map((item) => (
+              <li
+                key={item}
+                className="flex gap-2 text-sm leading-snug text-foreground"
+              >
+                <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent" />
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-xs text-muted">Publications — coming soon</p>
         </section>
       </main>
     </div>
