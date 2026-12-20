@@ -12,7 +12,7 @@ const education = [
 
 const experience = [
   "Economist",
-  "IT company Digital Currency Project Principal Manager",
+  "IT company Project Manager",
   "Author, Student B",
 ];
 
@@ -22,16 +22,12 @@ const books = [
     description:
       "A modern fable for the 21st century, following animal agents that learn about the human world.",
   },
-  {
-    title: "Economics as Code",
-    description:
-      "A vision of economics in the age of artificial intelligence, where algorithms, AI agents, and digital institutions reshape how economies function.",
-  },
 ];
 
 const research = [
-  "Score-Based AI Dialogue Systems",
-  "Applied Mathematics for Artificial Intelligence",
+  "AI-Driven Learning and Assessment Systems",
+  "Geometric Deep Learning for Knowledge Graphs",
+  "Agent-Based Modeling of the Animal Intelligence Universe",
 ];
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
@@ -56,10 +52,9 @@ export default function Home() {
         </header>
 
         <p className="mb-8 max-w-3xl text-[15px] leading-relaxed text-muted">
-          Will Shin is an author, computer science researcher, and economist.
-          His work explores the intersection of artificial intelligence,
-          economics, and storytelling through books, research, and creative
-          projects.
+          Will Shin is an author and independent researcher. His work explores
+          life in the age of AI through storytelling, with the goal of bringing
+          his stories to life through creative, interactive projects.
         </p>
 
         <div className="mb-7 grid gap-8 sm:grid-cols-2">
@@ -111,7 +106,7 @@ export default function Home() {
         </section>
 
         <section>
-          <SectionTitle>Current Research</SectionTitle>
+          <SectionTitle>Research Interests</SectionTitle>
           <ul className="space-y-2">
             {research.map((item) => (
               <li
